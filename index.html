@@ -38,7 +38,7 @@
 </head>
 
 <body>
-    <button id="langSwitchBtn"
+    <button type="button" id="langSwitchBtn"
         style="display:none;top:20px;right:150px;z-index:10000004;padding:8px 16px;border-radius:8px;background:#fff;color:#222;border:1px solid #dadce0;cursor:pointer;">
         EN/VI
     </button>
@@ -51,7 +51,7 @@
         z-index: 10003;
         font-family: Arial, sans-serif;
     ">
-        <button id="googleLoginBtn" style="
+        <button type="button" id="googleLoginBtn" style="
             display: flex;
             align-items: center;
             padding: 8px 12px;
@@ -92,12 +92,12 @@
                 height: 24px;
                 border-radius: 50%;
                 margin-right: 8px;
-            ">
+            " alt="Signed-in account avatar">
             <div style="margin-right: 12px;">
                 <div id="userName" style="font-weight: 500; color: #ffffff;"></div>
                 <div id="userEmail" style="font-size: 12px; color: #ffffff;"></div>
             </div>
-            <button id="logoutBtn"
+            <button type="button" id="logoutBtn"
                 style="padding: 4px 8px; background: none; border: 1px solid #dadce0; border-radius: 4px; font-size: 12px; cursor: pointer; color: #fbfbfc;"
                 data-i18n="logout">Đăng xuất</button>
         </div>
@@ -110,7 +110,7 @@
     <div class="overlay">
         <div class="stars-container" id="starsContainer"></div>
         <img id="gift-image" src="image/happy3.gif"
-            style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 10000; max-width: 80%; max-height: 80%;" />
+            style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 10000; max-width: 80%; max-height: 80%;" / alt="">
         <div class="content-display" id="contentDisplay">
             <p id="contentText"></p>
         </div>
@@ -119,11 +119,11 @@
             <div class="book" id="book"></div>
         </div>
 
-        <button class="music-control" id="musicControl" title="Play/Pause Music">
+        <button type="button" class="music-control" id="musicControl" title="Play/Pause Music">
             ▶
         </button>
 
-        <button class="settings-button" id="settingsButton" title="Settings" style="display: none;">
+        <button type="button" class="settings-button" id="settingsButton" title="Settings" style="display: none;">
             ⚙
         </button>
 
@@ -266,18 +266,18 @@
                         </div>
                         <div data-i18n="followNote" class="settings-p">
                             🥰 Hãy <a href="https://www.tiktok.com/@iamtritoan?is_from_webapp=1&sender_device=pc"
-                                target="_blank" style="color:#ff0050;font-weight:bold;text-decoration:underline;">follow
+                                target="_blank" style="color:#ff0050;font-weight:bold;text-decoration:underline;" rel="noopener noreferrer">follow
                                 mình</a> để cập nhật những website mới nhất, nhanh nhất nhé!
                         </div>
                         <div class="settings-p" data-i18n="notVietnamWarning">
                             ⚠️ Nếu bạn không phải người Việt Nam, bạn sẽ không thanh toán được qua website này, hãy nhắn
                             tin qua TikTok
                             <a href="https://www.tiktok.com/@iamtritoan?is_from_webapp=1&sender_device=pc"
-                                target="_blank" style="color:#ff0050;font-weight:bold;text-decoration:underline;">
+                                target="_blank" style="color:#ff0050;font-weight:bold;text-decoration:underline;" rel="noopener noreferrer">
                                 @iamtritoan</a> để được hỗ trợ thanh toán sản phẩm này.
                         </div>
                     </div>
-                    <button id="applySettings" class="apply-settings-btn" data-i18n="apply">🎉 Áp Dụng Cài Đặt</button>
+                    <button type="button" id="applySettings" class="apply-settings-btn" data-i18n="apply">🎉 Áp Dụng Cài Đặt</button>
                 </div>
             </div>
         </div>
@@ -297,13 +297,13 @@
             style="display:none; position:fixed; top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.5);z-index:99999;">
             <div
                 style="position:relative; margin: 5% auto; width: 90%; max-width: 800px; background:white; padding:20px; border-radius:10px;">
-                <button onclick="document.getElementById('paymentModal').style.display='none'"
+                <button type="button" onclick="document.getElementById('paymentModal').style.display='none'"
                     style="position:absolute;top:10px;right:10px;">✖</button>
                 <iframe id="paymentIframe" style="width:100%; height:600px; border:none;"></iframe>
             </div>
         </div>
         <!-- Nút Full màn hình, chỉ hiện trên Android -->
-        <button id="fullscreenBtn" style="
+        <button type="button" id="fullscreenBtn" style="
     position: fixed;
     bottom: 20px;
     right: 20px;
@@ -317,7 +317,7 @@
     box-shadow: 0 2px 8px rgba(0,0,0,0.15);
     cursor: pointer;
     display: none;
-">
+" aria-label="Toggle fullscreen">
             <img style="
     width: 20px;
     height: 20px;
